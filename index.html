@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Austin Airway Health · 90-Day Growth Plan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f8f7; --paper:#ffffff; --ink:#14211d; --muted:#5b6b66; --line:#e3e9e6;
+  --teal:#0f766e; --teal-2:#14b8a6; --teal-soft:#e6f4f1; --sky:#e8f1fb; --amber:#b45309; --amber-soft:#fdf3e4;
+  --red:#b42318; --red-soft:#fdecea; --green:#15803d; --green-soft:#e7f5ec;
+  --radius:16px; --shadow:0 1px 2px rgba(16,40,34,.05),0 8px 24px rgba(16,40,34,.06);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,Segoe UI,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;margin:0 0 .5em;letter-spacing:-.01em}
+h2{font-size:clamp(1.7rem,3.2vw,2.3rem)}
+h3{font-size:1.2rem;font-family:Inter,sans-serif;font-weight:700;letter-spacing:0}
+p{margin:0 0 1em}
+a{color:var(--teal)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+/* hero */
+.hero{background:radial-gradient(1200px 500px at 85% -10%,#5eead4 0%,transparent 55%),linear-gradient(160deg,#0b3b36 0%,#0f766e 70%,#11807a 100%);color:#fff;padding:72px 0 96px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;inset:auto -10% -60px -10%;height:120px;background:var(--bg);border-radius:50% 50% 0 0/100% 100% 0 0}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;background:rgba(255,255,255,.14);padding:6px 12px;border-radius:999px;margin-bottom:18px}
+.hero h1{font-size:clamp(2.2rem,5.5vw,3.8rem);max-width:820px}
+.hero p.lead{font-size:clamp(1.05rem,2vw,1.25rem);max-width:720px;opacity:.92}
+.hero .meta{font-size:.9rem;opacity:.75;margin-top:22px}
+.engines{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px;max-width:900px}
+.engine{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:16px;backdrop-filter:blur(4px);text-decoration:none;color:#fff;transition:transform .15s,background .15s}
+.engine:hover{transform:translateY(-2px);background:rgba(255,255,255,.16)}
+.engine b{display:block;font-size:1.02rem;margin-bottom:4px}
+.engine span{font-size:.88rem;opacity:.85}
+.engine .n{font-family:Fraunces,serif;font-size:1.6rem;opacity:.6;display:block;line-height:1}
+
+/* nav */
+nav.tabs{position:sticky;top:0;z-index:20;background:rgba(246,248,247,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav.tabs .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding-top:10px;padding-bottom:10px}
+nav.tabs .wrap::-webkit-scrollbar{display:none}
+nav.tabs a{white-space:nowrap;text-decoration:none;color:var(--muted);font-weight:600;font-size:.9rem;padding:8px 14px;border-radius:999px;transition:.15s}
+nav.tabs a:hover{background:var(--teal-soft);color:var(--teal)}
+nav.tabs a.active{background:var(--teal);color:#fff}
+
+section{padding:64px 0 8px;scroll-margin-top:60px}
+.kicker{color:var(--teal);font-weight:700;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px}
+.sub{color:var(--muted);font-size:1.08rem;max-width:760px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:24px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.stack>*+*{margin-top:18px}
+.pill{display:inline-block;font-size:.75rem;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--teal-soft);color:var(--teal)}
+.pill.b{background:var(--sky);color:#1d4ed8}.pill.c{background:var(--amber-soft);color:var(--amber)}
+.note{background:var(--amber-soft);border-left:4px solid #f59e0b;border-radius:10px;padding:14px 16px;font-size:.95rem}
+.note.teal{background:var(--teal-soft);border-color:var(--teal-2)}
+ul.clean{list-style:none;padding:0;margin:0}
+ul.clean li{padding:8px 0 8px 28px;position:relative;border-bottom:1px dashed var(--line)}
+ul.clean li:last-child{border-bottom:0}
+ul.clean li:before{content:"";position:absolute;left:4px;top:15px;width:10px;height:10px;border-radius:50%;background:var(--teal-2)}
+
+/* what we heard */
+.heard{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.heard .card{padding:18px}
+.heard .card b{display:block;margin-bottom:4px}
+
+/* scoreboard */
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:700}
+.score input{width:100%;max-width:120px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fbfdfc}
+.score input:focus{outline:2px solid var(--teal-2);border-color:transparent}
+.tbl-wrap{overflow-x:auto}
+.tiny{font-size:.82rem;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:6px;font:600 .9rem Inter,sans-serif;padding:9px 16px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;transition:.15s}
+.btn:hover{border-color:var(--teal-2);color:var(--teal)}
+.btn.primary{background:var(--teal);color:#fff;border-color:var(--teal)}
+.btn.primary:hover{background:#0b5f58;color:#fff}
+
+/* referral pieces */
+.steps4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.step{position:relative;padding:20px}
+.step .num{width:34px;height:34px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-weight:700;margin-bottom:12px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.filters button{border:1px solid var(--line);background:#fff;padding:7px 14px;border-radius:999px;font:600 .85rem Inter,sans-serif;cursor:pointer;color:var(--muted)}
+.filters button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.target{display:grid;grid-template-columns:110px 1fr 1.2fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);align-items:start}
+.target:last-child{border-bottom:0}
+
+/* checklist builder */
+.screen label{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border-radius:10px;cursor:pointer;transition:.12s}
+.screen label:hover{background:var(--teal-soft)}
+.screen input{margin-top:5px;accent-color:var(--teal);width:18px;height:18px}
+.meter{height:10px;background:var(--line);border-radius:99px;overflow:hidden;margin:10px 0 6px}
+.meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--teal-2),var(--teal));transition:width .3s}
+
+/* accordion */
+details{background:var(--paper);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;box-shadow:var(--shadow)}
+summary{cursor:pointer;list-style:none;padding:16px 20px;font-weight:700;display:flex;justify-content:space-between;align-items:center;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:1.4rem;color:var(--teal);font-weight:400}
+details[open] summary:after{content:"–"}
+details .body{padding:0 20px 18px}
+
+/* specialty tabs */
+.spec-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.spec-tabs button{border:1px solid var(--line);background:#fff;padding:8px 14px;border-radius:10px;font:600 .88rem Inter,sans-serif;cursor:pointer}
+.spec-tabs button.on{background:var(--teal);border-color:var(--teal);color:#fff}
+.spec-panel{min-height:96px}
+
+/* fine / off */
+.fine{border-top:4px solid var(--green)}
+.off{border-top:4px solid var(--red)}
+.fine li:before{background:var(--green)}
+.off li:before{background:var(--red)}
+
+/* ladder */
+.ladder{display:flex;flex-direction:column-reverse;gap:12px}
+.rung{display:grid;grid-template-columns:70px 1fr 160px;gap:16px;align-items:center;padding:18px 20px;border-radius:14px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow)}
+.rung .lvl{font-family:Fraunces,serif;font-size:2rem;color:var(--teal);line-height:1}
+.rung:nth-child(1){margin-right:18%}.rung:nth-child(2){margin-right:9%;margin-left:9%}.rung:nth-child(3){margin-left:18%;background:linear-gradient(135deg,#0f766e,#14b8a6);color:#fff;border:0}
+.rung:nth-child(3) .lvl,.rung:nth-child(3) .tiny{color:#fff}
+.rung .target-n{font-weight:700;text-align:right}
+
+/* timeline */
+.timeline{position:relative;padding-left:28px}
+.timeline:before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--teal-2),var(--line))}
+.phase{position:relative;margin-bottom:14px}
+.phase:before{content:"";position:absolute;left:-25px;top:20px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--teal)}
+.phase .when{font-weight:700;color:var(--teal);font-size:.85rem;text-transform:uppercase;letter-spacing:.06em}
+.phase .time{font-size:.82rem;color:var(--muted)}
+.task{display:flex;gap:10px;align-items:flex-start;padding:6px 0}
+.task input{accent-color:var(--teal);width:18px;height:18px;margin-top:4px;flex:none}
+.task.done span{text-decoration:line-through;color:var(--muted)}
+.progress{display:flex;align-items:center;gap:12px;margin:8px 0 22px}
+.progress .meter{flex:1;margin:0}
+
+footer{margin-top:72px;padding:40px 0 60px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+.sources a{display:block;padding:6px 0}
+
+@media (max-width:820px){
+  .engines,.grid3,.steps4{grid-template-columns:1fr}
+  .grid2,.heard{grid-template-columns:1fr}
+  .target{grid-template-columns:1fr;gap:4px}
+  .rung{grid-template-columns:50px 1fr}.rung .target-n{grid-column:2;text-align:left}
+  .rung:nth-child(n){margin:0}
+}
+@media print{
+  nav.tabs,.btn,.filters,.spec-tabs{display:none!important}
+  .hero{background:#0f766e!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  details{break-inside:avoid}details .body{display:block}
+  section{padding-top:24px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Prepared for Dr. T · Austin Airway Health</span>
+    <h1>Get Austin's doctors sending you the patients who need you.</h1>
+    <p class="lead">A 90-day plan to build a referral network in Austin, grow your reach beyond your own channels, and write down what works so you can repeat it in the next city.</p>
+    <div class="engines">
+      <a class="engine" href="#referrals"><span class="n">01</span><b>Austin referral engine</b><span>Doctors and therapists who send you patients every month</span></a>
+      <a class="engine" href="#authority"><span class="n">02</span><b>Authority engine</b><span>Podcasts, published results and the <i>Cooked</i> book</span></a>
+      <a class="engine" href="#replicate"><span class="n">03</span><b>Replication engine</b><span>A playbook so the next city is copy-and-paste</span></a>
+    </div>
+    <p class="meta">Prepared by Jeremy Bergeron · December 2026 · A working draft for you and your team to edit</p>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="Sections">
+  <div class="wrap">
+    <a href="#problem">The problem</a>
+    <a href="#scoreboard">Scoreboard</a>
+    <a href="#referrals">Referrals</a>
+    <a href="#events">Education events</a>
+    <a href="#guardrails">Guardrails</a>
+    <a href="#authority">Authority</a>
+    <a href="#replicate">Next city</a>
+    <a href="#calendar">90 days</a>
+    <a href="#team">Team & budget</a>
+    <a href="#decisions">Your decisions</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<section id="problem">
+  <div class="kicker">The real problem</div>
+  <h2>Patients can find you. Doctors still don't know what you do.</h2>
+  <p class="sub">Your TikTok is working. The gap is with the providers who should be sending you patients. Most MDs, ENTs and pediatricians have never been taught this treatment exists, and many won't take advice from a dentist. So this plan doesn't try to win doctors over one cold call at a time. It does three things instead: puts a messenger in front of them they already trust, gives them a real professional reason to show up, and makes referring to you easy and good for their patients.</p>
+
+  <h3 style="margin-top:30px">What we're building on, from our conversation</h3>
+  <div class="heard">
+    <div class="card"><b>A clear lane in Austin</b>As far as you know, you're the only provider in Austin offering MSE. The nearest one you know of is in San Antonio.</div>
+    <div class="card"><b>Proof the education model works</b>One national reflux webinar brought a wave of new patients, because people heard something they'd never heard before.</div>
+    <div class="card"><b>Advice from someone who's done it</b>James Nestor told you to get on more podcasts and write the book, and that you climb the podcast ladder one rung at a time.</div>
+    <div class="card"><b>Demand beyond Austin</b>Patients already fly in to see you. That tells us where your next market might be.</div>
+  </div>
+</section>
+
+<section id="scoreboard">
+  <div class="kicker">90-day scoreboard</div>
+  <h2>One number matters most: new patients referred by another provider.</h2>
+  <p class="sub">Everything else feeds it. The targets are my starting suggestions. Fill in your real "Today" numbers and we'll reset the targets together.</p>
+  <div class="card score">
+    <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Metric</th><th>Today</th><th>Day 30</th><th>Day 90</th></tr></thead>
+      <tbody id="scoreBody"></tbody>
+    </table>
+    </div>
+    <p class="tiny" style="margin-top:12px">Numbers you type are saved in this browser only. They don't sync to your team. Use Print or "Save as PDF" to share a snapshot.</p>
+    <button class="btn" onclick="window.print()">Print or save as PDF</button>
+  </div>
+  <div class="note teal" style="margin-top:18px"><b>Start this week:</b> ask every new patient "Who told you about us?" and write it down. If we don't track where patients come from, we can't tell which part of the plan is working.</div>
+</section>
+
+<section id="referrals">
+  <div class="kicker">Engine 1 · Austin referral engine</div>
+  <h2>Four pieces, built in this order.</h2>
+  <div class="steps4" style="margin-top:22px">
+    <div class="card step"><div class="num">1</div><h3>An MD partner</h3><p class="tiny">Doctors listen to doctors. One MD who says "I send my patients here" does more than a hundred cold calls.</p></div>
+    <div class="card step"><div class="num">2</div><h3>A referral kit</h3><p class="tiny">A one-page checklist, a one-step referral, and a letter back to the referring doctor every time.</p></div>
+    <div class="card step"><div class="num">3</div><h3>A physician liaison</h3><p class="tiny">The "someone who goes to the offices" idea, done the proven way, as a 60-day test.</p></div>
+    <div class="card step"><div class="num">4</div><h3>The right order</h3><p class="tiny">Start with people already halfway to yes. They become your proof for the harder groups.</p></div>
+  </div>
+
+  <div style="margin-top:28px">
+    <details open>
+      <summary>1 · Recruit one MD partner</summary>
+      <div class="body">
+        <ul class="clean">
+          <li><b>Who:</b> a sleep medicine doctor, a cash-pay functional or concierge MD, an integrative pediatrician, or an open-minded ENT. Start with cash-pay and wellness doctors, as you suggested.</li>
+          <li><b>What they do:</b> co-present at your education events, review your outcomes data, and put their name on the invite.</li>
+          <li><b>How it's set up:</b> a written advisor agreement for real work (talks, data review), paid a fair rate for that work, and never tied to how many patients they send. Your attorney signs off first (see <a href="#guardrails">Guardrails</a>).</li>
+          <li><b>Where to look:</b> your current patients' own doctors who have noticed results, the reflux webinar host's network, and physicians I know in Austin.</li>
+        </ul>
+      </div>
+    </details>
+    <details>
+      <summary>2 · Build the referral kit before anyone knocks on a door</summary>
+      <div class="body">
+        <p>Doctors refer when it's easy and when it makes them look good to their patients.</p>
+        <ul class="clean">
+          <li><b>One-page "Is it the airway?" checklist</b> for their front desk and clinical staff. A draft is below for you to edit.</li>
+          <li><b>One-step referral:</b> a short online form or fax, and a promise that you'll see the patient within 5 business days.</li>
+          <li><b>Close the loop every time:</b> a short letter back after the consult, and again after treatment with the before-and-after sleep numbers. This is what turns one referral into a monthly habit. It's also how doctors learn about MSE without sitting through a lecture.</li>
+        </ul>
+      </div>
+    </details>
+    <details>
+      <summary>3 · Hire a physician liaison for a 60-day test</summary>
+      <div class="body">
+        <ul class="clean">
+          <li><b>Profile:</b> someone who has sold to doctors before (medical device or pharma), or a clinician who's good with people (dental hygienist, respiratory therapist, PT).</li>
+          <li><b>Cost:</b> full-time physician liaisons in Texas average about $126K a year (<a href="https://www.salary.com/research/salary/posting/physician-liaison-salary/tx" target="_blank" rel="noopener">Salary.com</a>). Austin postings run lower, around $72K to $108K (<a href="https://talents.vaia.com/companies/pain-control-of-texas-pllc/physician-liaison-10030780/" target="_blank" rel="noopener">example</a>). For a test, go part-time or contract. One Austin clinic posted a part-time liaison role at $25 to $28 an hour (<a href="https://www.weekdaydoc.com/jobs/f4b19323-840e-40c5-a9bb-fc32725c2a64" target="_blank" rel="noopener">posting</a>).</li>
+          <li><b>The test:</b> 60 days, about 10 office visits a week, every visit logged (who, what they said, next step). On day 60, decide to keep it, change it or stop it, based on referrals per month.</li>
+          <li><b>Pay:</b> a flat rate during the test. Have the attorney clear any bonus tied to patient volume first.</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+
+  <h3 style="margin-top:34px">4 · Who to visit first</h3>
+  <p class="tiny">Tap a group to filter.</p>
+  <div class="filters" id="tFilters">
+    <button class="on" data-f="all">All</button>
+    <button data-f="A">A · Start here</button>
+    <button data-f="B">B · Month 2</button>
+    <button data-f="C">C · Day 60+</button>
+  </div>
+  <div class="card" id="targets" style="padding:8px 24px"></div>
+
+  <h3 style="margin-top:34px">Draft: "Is it the airway?" checklist for referring offices</h3>
+  <p class="sub" style="font-size:1rem">A starting draft for you to edit before it goes to any office. It's a prompt for a conversation, not a diagnosis. Tick the boxes to see how it reads.</p>
+  <div class="grid2">
+    <div class="card screen" id="screen"></div>
+    <div class="card">
+      <h3>How it reads</h3>
+      <div class="meter"><i id="screenBar"></i></div>
+      <p id="screenMsg" class="tiny">No signs checked yet.</p>
+      <div class="note" style="margin-top:14px;font-size:.88rem">Dr. T to confirm the wording and when to refer. This page doesn't give medical advice.</div>
+    </div>
+  </div>
+</section>
+
+<section id="events">
+  <div class="kicker">Engine 1, part 2 · Education events</div>
+  <h2>Give doctors a professional reason to show up.</h2>
+  <p class="sub">The legal answer to "what's in it for them" is continuing education credit plus a better answer for the patients they're stuck on. Doctors have to earn credits every year. An event that gives credit lands on their calendar instead of in their junk mail.</p>
+
+  <div class="card" style="margin-top:20px">
+    <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Format</th><th>Audience</th><th>Size</th><th>How often</th><th>Who runs it</th></tr></thead>
+      <tbody>
+        <tr><td><b>In-office lunch-and-learn</b></td><td>One practice's doctors and staff</td><td>5–15</td><td>Weekly, once the liaison is booking</td><td>Liaison books, you present</td></tr>
+        <tr><td><b>Local webinar</b> (your reflux format, Austin-only invite)</td><td>One specialty at a time</td><td>20–100</td><td>Monthly</td><td>You plus the MD partner</td></tr>
+        <tr><td><b>"Austin Airway Rounds" dinner</b></td><td>Mixed: MDs, PTs, myo therapists, dentists</td><td>15–25</td><td>Quarterly</td><td>You host, the MD partner co-presents real cases</td></tr>
+        <tr><td><b>Accredited CME course</b></td><td>MDs</td><td>30+</td><td>Twice a year</td><td>An accredited partner handles the credit</td></tr>
+        <tr><td><b>Parent nights</b> (schools, parent groups)</td><td>Parents</td><td>30–100</td><td>Monthly</td><td>You. These bring pediatric patients straight in</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </div>
+
+  <h3 style="margin-top:30px">One webinar per specialty, each built around their problem</h3>
+  <div class="spec-tabs" id="specTabs"></div>
+  <div class="card spec-panel" id="specPanel"></div>
+
+  <div class="grid2" style="margin-top:22px">
+    <div class="card">
+      <h3>How to offer MD credit</h3>
+      <p>You don't have to become accredited yourself. An organization that's already accredited can run the course with you. That setup is called joint providership (<a href="https://accme.org/joint-providership" target="_blank" rel="noopener">ACCME</a>). The accredited partner is responsible for following the rules, so the content has to be balanced education, not a pitch for your clinic.</p>
+      <ul class="clean">
+        <li>Ask university CME offices, medical societies and specialty groups that offer joint providership. Some charge a fee.</li>
+        <li>Plan for a few months of lead time, and ask each provider for theirs.</li>
+        <li>PTs, speech therapists, hygienists and myo therapists earn credit through their own boards, so check each group separately.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>The follow-up is where referrals come from</h3>
+      <p>Everyone who attends gets the referral kit within 48 hours and a visit from the liaison within two weeks.</p>
+      <div class="note teal">An event with no follow-up is just a nice dinner.</div>
+    </div>
+  </div>
+</section>
+
+<section id="guardrails">
+  <div class="kicker">Guardrails</div>
+  <h2>Grow fast, and stay clean.</h2>
+  <p class="sub">An hour with a Texas healthcare attorney before the liaison starts is the cheapest insurance in this plan. This section is an outline to bring to that meeting. It isn't legal advice.</p>
+  <div class="card" style="margin-top:18px">
+    <p style="margin:0">Texas makes it a crime to knowingly offer or accept anything of value, directly or indirectly, for steering patients to a licensed provider. The base offense is a Class A misdemeanor (<a href="https://texas.public.law/statutes/tex._occ._code_section_102.001" target="_blank" rel="noopener">Tex. Occ. Code § 102.001</a>). The Texas dental board has its own rule on solicitation, referrals and gift schemes (<a href="https://www.law.cornell.edu/regulations/texas/22-Tex-Admin-Code-SS-108-58" target="_blank" rel="noopener">22 TAC § 108.58</a>). Federal rules also apply to patients covered by government health plans.</p>
+  </div>
+  <div class="grid2" style="margin-top:18px">
+    <div class="card fine"><h3>Usually fine (confirm with your attorney)</h3><ul class="clean">
+      <li>Education events and continuing education credit</li>
+      <li>Sending treatment results back to the referring doctor</li>
+      <li>Paying an MD advisor a fair rate for real, documented work</li>
+      <li>A salaried liaison or employee</li>
+      <li>Modest food at an education event, within the rules</li></ul></div>
+    <div class="card off"><h3>Off-limits</h3><ul class="clean">
+      <li>Paying per referral, in any form</li>
+      <li>Gifts, trips or perks for doctors who refer</li>
+      <li>Revenue share or "marketing fees" to referral sources</li>
+      <li>Free or discounted care for referrers in exchange for referrals</li>
+      <li>Anything you'd be uncomfortable seeing in the newspaper</li></ul></div>
+  </div>
+  <div class="grid2" style="margin-top:18px">
+    <div class="card"><h3>Questions for the attorney</h3><div id="attyList"></div></div>
+    <div class="card"><h3>How to talk about results</h3><ul class="clean">
+      <li>Say "can contribute to" and "worth screening for," not "cures."</li>
+      <li>Show real before-and-after sleep numbers, with the patient's consent.</li>
+      <li>With doctors, lead with "here's another option for the patients who aren't getting better," not "your way is wrong." Doctors who don't feel attacked refer more.</li></ul></div>
+  </div>
+</section>
+
+<section id="authority">
+  <div class="kicker">Engine 2 · Authority</div>
+  <h2>Make sure doctors have already heard your name.</h2>
+  <p class="sub">By the time the liaison walks in, the doctor should already know who you are. Three tools do that: podcasts, published results and the book.</p>
+
+  <h3 style="margin-top:28px">The podcast ladder</h3>
+  <p class="tiny">Hosts book guests who've been on shows one level below theirs, which is Nestor's point. So we book many rung-1 and rung-2 shows fast and use them to pitch the next rung.</p>
+  <div class="ladder" style="margin-top:16px">
+    <div class="rung"><div class="lvl">1</div><div><b>Parenting, sleep, functional medicine and dental-adjacent health shows</b><div class="tiny">Practice, clips, and proof you're a good guest</div></div><div class="target-n">6–8 recorded</div></div>
+    <div class="rung"><div class="lvl">2</div><div><b>Mid-size wellness, biohacking, men's health and performance shows</b><div class="tiny">A bigger audience, and credibility for rung 3</div></div><div class="target-n">2–3 recorded</div></div>
+    <div class="rung"><div class="lvl">3</div><div><b>Williamson, Huberman and Rogan tier</b><div class="tiny">The breakout. It usually follows the book or a viral moment</div></div><div class="target-n">1 warm intro made</div></div>
+  </div>
+
+  <div class="grid2" style="margin-top:22px">
+    <div class="card"><h3>What we build first</h3><ul class="clean">
+      <li><b>Guest one-sheet:</b> who you are, the "cooked airway" idea in one line, five topics, your best clips and results.</li>
+      <li><b>Three signature stories</b> told the same way every time: a child, an adult with sleep apnea, a reflux patient.</li>
+      <li><b>Angles for a general audience:</b> "Your kid's attention problems might be a breathing problem," "Why you wake up tired," "Reflux that won't go away."</li>
+      <li><b>A target list of 50 shows</b> ranked by audience fit, with a host contact for each. My wife's media company has launched about 40 podcasts, and that's the network I'd use for intros.</li>
+      <li><b>Warm intros, not cold pitches,</b> for the top-tier shows, through people in your airway network who already know the hosts.</li></ul></div>
+    <div class="card"><h3>Use your own podcast to build relationships</h3>
+      <p>Invite the local doctors and therapists you want referrals from onto your show. People like being interviewed. Thirty minutes on your podcast builds more of a relationship than three office visits, and their audience hears you too.</p>
+      <div class="note teal">It also gets your show away from only talking to people in the field, which is the trap you described.</div></div>
+  </div>
+
+  <h3 style="margin-top:30px">Outcomes data: the answer to "there are no studies"</h3>
+  <div class="grid2">
+    <div class="card"><h3>Measure the same things on every patient, before and after</h3><ul class="clean">
+      <li>Home sleep test: AHI and oxygen drops</li>
+      <li>Epworth Sleepiness Scale and NOSE nasal-breathing score</li>
+      <li>Pediatric Sleep Questionnaire for children</li>
+      <li>CBCT airway images and millimeters of expansion</li>
+      <li>A reflux symptom score for reflux patients</li></ul>
+      <p class="tiny" style="margin-top:10px">These are suggested standard measures. You pick the final set.</p></div>
+    <div class="card"><h3>What the data gets you</h3><ul class="clean">
+      <li>A one-page quarterly outcomes report for every referring doctor</li>
+      <li>A published case series within 12 months, with a research partner. Publishing usually needs an ethics review (IRB) and patient consent, so set those up before you start collecting.</li>
+      <li>Real numbers to use on podcasts, in webinars and in the book</li></ul></div>
+  </div>
+
+  <h3 style="margin-top:30px">The book: <i>Cooked</i></h3>
+  <div class="card">
+    <p>The title is strong, and the airway world already associates "cooked" with you. One thing to know: Michael Pollan published a well-known book called <i>Cooked</i> in 2013, and it became a Netflix series. Nobody can own a book title, but a clear subtitle will help people find yours. For example: <i>Cooked: How Modern Medicine Shrank Your Airway, Your Face and Your Sleep</i>.</p>
+    <div class="steps4" style="margin-top:16px">
+      <div class="step" style="padding:0"><div class="num">1</div><b>Build the platform</b><p class="tiny">Publishers look hard at audience size. Your TikTok plus the podcast run is the pitch.</p></div>
+      <div class="step" style="padding:0"><div class="num">2</div><b>Hire a collaborator</b><p class="tiny">A ghostwriter who knows health books. You talk and they write in your voice. About 15 to 20 recorded sessions gives them most of the raw material.</p></div>
+      <div class="step" style="padding:0"><div class="num">3</div><b>Write the proposal</b><p class="tiny">The big idea, who it's for, comparable books (<i>Breath</i> by James Nestor, <i>Jaws</i> by Sandra Kahn and Paul Ehrlich), your platform, an outline, and two sample chapters.</p></div>
+      <div class="step" style="padding:0"><div class="num">4</div><b>Agent, then publisher</b><p class="tiny">An agent sells it to publishers. Once the proposal is real, ask Nestor for a blurb. He already offered to help.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="replicate">
+  <div class="kicker">Engine 3 · Replication</div>
+  <h2>Write it down now so the next city is copy-and-paste.</h2>
+  <p class="sub">You said it yourself: you're not ready to scale yet. Don't open a second market until Austin runs without you pushing it.</p>
+  <div class="grid3" style="margin-top:20px">
+    <div class="card"><h3>The gate for city two</h3><ul class="clean"><li>20+ providers referring</li><li>12+ referred patients a month, three months in a row</li><li>A liaison working from the playbook without you</li></ul><p class="tiny">Suggested. We set the final gate together.</p></div>
+    <div class="card"><h3>What goes in the playbook</h3><ul class="clean"><li>The target list and the order to work it</li><li>Liaison script, visit log and weekly rhythm</li><li>Referral kit, letters back and outcomes report</li><li>Event formats, slides and CME partners</li><li>Hiring profiles and the scoreboard</li></ul></div>
+    <div class="card"><h3>Picking city two</h3><p>You already have patients flying in. Track where they come from. The city that sends you the most is your best bet.</p><h3 style="margin-top:14px">Three ways to expand</h3><ul class="clean"><li>Your own clinic with an associate you train in MSE</li><li>Partner with an established dentist in that city</li><li>A training program for other dentists</li></ul></div>
+  </div>
+  <div class="note teal" style="margin-top:18px">Raise money once Austin's numbers prove the model. Investors fund a playbook that's already working, not an idea.</div>
+</section>
+
+<section id="calendar">
+  <div class="kicker">90-day calendar</div>
+  <h2>Set it up before your break, launch when you're back.</h2>
+  <p class="sub">The setup work keeps moving while you're away, so the first week back in January starts the clock. Day 90 lands around mid-April. Tick items off as they're done.</p>
+  <div class="progress"><b id="tlPct">0%</b><div class="meter"><i id="tlBar"></i></div><button class="btn" id="tlReset">Reset</button></div>
+  <div class="timeline" id="timeline"></div>
+  <p class="tiny">Your ticks are saved in this browser only.</p>
+</section>
+
+<section id="team">
+  <div class="kicker">Team and budget</div>
+  <h2>Who does what.</h2>
+  <div class="card" style="margin-top:18px">
+    <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Role</th><th>Who</th><th>Rough cost</th></tr></thead>
+      <tbody>
+        <tr><td><b>Owner of the plan</b></td><td>Dr. T</td><td>Your time, per the calendar</td></tr>
+        <tr><td><b>Physician liaison (60-day test)</b></td><td>New part-time or contract hire</td><td>About $4,500–$5,000 at 20 hrs/week and $25–$28/hr</td></tr>
+        <tr><td><b>Healthcare attorney</b></td><td>Texas healthcare compliance lawyer</td><td>A few hours. Get a quote</td></tr>
+        <tr><td><b>MD partner</b></td><td>A sleep, functional or integrative MD</td><td>A fair rate for real work, set with the attorney</td></tr>
+        <tr><td><b>CME partner</b></td><td>An accredited provider (joint providership)</td><td>Some charge a fee. Get quotes</td></tr>
+        <tr><td><b>Podcast booking and one-sheet</b></td><td>My network, or a booking agency</td><td>Depends on the setup</td></tr>
+        <tr><td><b>Book collaborator</b></td><td>A health-book ghostwriter</td><td>Varies widely. Get three quotes</td></tr>
+        <tr><td><b>Day-to-day coordinator</b></td><td>Your social team or a part-time coordinator</td><td>Use your existing team where you can</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="tiny" style="margin-top:12px">Only the liaison cost comes from published pay data. Everything else needs real quotes before you commit.</p>
+  </div>
+</section>
+
+<section id="decisions">
+  <div class="kicker">Decisions needed from you</div>
+  <h2>Seven answers get this moving.</h2>
+  <div class="card" style="margin-top:18px"><div id="decList"></div></div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="grid2">
+      <div>
+        <h3 style="color:var(--ink)">Sources</h3>
+        <div class="sources">
+          <a href="https://texas.public.law/statutes/tex._occ._code_section_102.001" target="_blank" rel="noopener">Texas Occupations Code § 102.001, soliciting patients</a>
+          <a href="https://www.law.cornell.edu/regulations/texas/22-Tex-Admin-Code-SS-108-58" target="_blank" rel="noopener">22 Texas Administrative Code § 108.58, dental board rule on solicitation and referrals</a>
+          <a href="https://accme.org/joint-providership" target="_blank" rel="noopener">ACCME, joint providership</a>
+          <a href="https://www.salary.com/research/salary/posting/physician-liaison-salary/tx" target="_blank" rel="noopener">Salary.com, physician liaison pay in Texas</a>
+          <a href="https://talents.vaia.com/companies/pain-control-of-texas-pllc/physician-liaison-10030780/" target="_blank" rel="noopener">Austin physician liaison posting (Pain Control of Texas)</a>
+          <a href="https://www.weekdaydoc.com/jobs/f4b19323-840e-40c5-a9bb-fc32725c2a64" target="_blank" rel="noopener">Austin part-time physician liaison posting (Medi-Weightloss)</a>
+        </div>
+      </div>
+      <div>
+        <h3 style="color:var(--ink)">About this plan</h3>
+        <p>This is a working draft based on our conversation in December 2026 and public sources linked here. The targets are suggestions to set together. The legal section is an outline for your attorney, not legal advice, and nothing on this page is medical advice.</p>
+        <p>Prepared with care by Jeremy Bergeron.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var store={get:function(k,d){try{var v=localStorage.getItem('aah:'+k);return v?JSON.parse(v):d}catch(e){return d}},
+             set:function(k,v){try{localStorage.setItem('aah:'+k,JSON.stringify(v))}catch(e){}}};
+
+  // Scoreboard
+  var metrics=[
+    ["New patients referred by another provider, per month","+3","+12"],
+    ["Providers who have referred at least once","5","20"],
+    ["Practices visited in person","40","120"],
+    ["MD partner signed","Shortlist of 5","1 signed"],
+    ["Education events held","1 booked","3 held"],
+    ["Outside podcasts recorded","3 booked","8 recorded"],
+    ["Patients with full before/after data","Protocol live","30"],
+    ["Cooked book proposal","Outline","Draft to agents"]];
+  var today=store.get('today',{});
+  var sb=document.getElementById('scoreBody');
+  metrics.forEach(function(m,i){
+    var tr=document.createElement('tr');
+    tr.innerHTML='<td><b>'+m[0]+'</b></td><td><input aria-label="Today: '+m[0]+'" placeholder="?" data-i="'+i+'"></td><td>'+m[1]+'</td><td>'+m[2]+'</td>';
+    var inp=tr.querySelector('input'); inp.value=today[i]||'';
+    inp.addEventListener('input',function(){today[i]=inp.value;store.set('today',today)});
+    sb.appendChild(tr);
+  });
+
+  // Targets
+  var targets=[
+    ["A","Myofunctional therapists, lactation consultants, speech therapists","They already see airway and tongue problems and need somewhere to send them"],
+    ["A","General and pediatric dentists who don't offer MSE","You take the cases they can't, then send the patient back for regular care"],
+    ["A","PTs and chiropractors treating neck, TMJ and posture","Forward head posture and jaw pain can trace back to the airway"],
+    ["A","Cash-pay functional and concierge MDs","Root-cause care is already how they talk to their patients"],
+    ["B","Sleep medicine doctors and sleep labs","Patients who can't tolerate CPAP need another option"],
+    ["B","GI doctors","Your reflux webinar already proved this connection lands"],
+    ["B","Allergists and integrative pediatricians","Children with chronic congestion and attention problems"],
+    ["C","ENTs, mainstream pediatricians, orthodontists","The hardest to move. Bring them outcomes data and your MD partner, not a pitch"]];
+  var tEl=document.getElementById('targets');
+  function renderT(f){
+    tEl.innerHTML='';
+    targets.filter(function(t){return f==='all'||t[0]===f}).forEach(function(t){
+      var cls=t[0]==='A'?'':t[0]==='B'?' b':' c';
+      var lbl=t[0]==='A'?'A · Start here':t[0]==='B'?'B · Month 2':'C · Day 60+';
+      var d=document.createElement('div');d.className='target';
+      d.innerHTML='<div><span class="pill'+cls+'">'+lbl+'</span></div><div><b>'+t[1]+'</b></div><div class="tiny" style="font-size:.92rem">'+t[2]+'</div>';
+      tEl.appendChild(d);
+    });
+  }
+  renderT('all');
+  document.querySelectorAll('#tFilters button').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.querySelectorAll('#tFilters button').forEach(function(x){x.classList.remove('on')});
+      b.classList.add('on');renderT(b.dataset.f);
+    });
+  });
+
+  // Screening draft
+  var signs=["Snoring most nights","Mouth breathing, awake or asleep","Waking up tired or unrefreshed","Bedwetting past the expected age (children)","Attention or behavior concerns (children)","Reflux that keeps coming back","Crowded teeth or a narrow upper jaw","Grinding teeth at night","Chronic nasal congestion"];
+  var sc=document.getElementById('screen'),bar=document.getElementById('screenBar'),msg=document.getElementById('screenMsg');
+  signs.forEach(function(s,i){
+    var l=document.createElement('label');
+    l.innerHTML='<input type="checkbox"><span>'+s+'</span>';
+    sc.appendChild(l);
+  });
+  sc.addEventListener('change',function(){
+    var n=sc.querySelectorAll('input:checked').length;
+    bar.style.width=(n/signs.length*100)+'%';
+    msg.textContent=n===0?'No signs checked yet.':n===1?'1 sign checked: worth mentioning to the patient.':n+' signs checked: worth a conversation about an airway evaluation.';
+  });
+
+  // Specialty webinars
+  var specs=[
+    ["GI doctors","Reflux that doesn't go away with medication.","This one has already worked nationally. Same format, Austin-only invite."],
+    ["Sleep doctors","Patients who can't tolerate CPAP.","Bring outcome numbers from patients like theirs."],
+    ["Pediatricians","Snoring, bedwetting, and \"attention problem or airway?\"","The message: screen the airway before reaching for medication."],
+    ["PTs & chiropractors","Forward head posture, neck pain and jaw pain.","These providers already think in root causes, so they're quick to say yes."],
+    ["Dentists","What to do with a narrow palate and a patient who breathes through their mouth.","Position yourself as the specialist they refer to, then send the patient back to them."]];
+  var st=document.getElementById('specTabs'),sp=document.getElementById('specPanel');
+  function showSpec(i){
+    st.querySelectorAll('button').forEach(function(b,j){b.classList.toggle('on',i===j)});
+    sp.innerHTML='<h3>'+specs[i][1]+'</h3><p style="margin:0">'+specs[i][2]+'</p>';
+  }
+  specs.forEach(function(s,i){var b=document.createElement('button');b.textContent=s[0];b.onclick=function(){showSpec(i)};st.appendChild(b)});
+  showSpec(0);
+
+  // Generic checklist
+  function checklist(el,key,items){
+    var state=store.get(key,{});
+    items.forEach(function(t,i){
+      var d=document.createElement('label');d.className='task'+(state[i]?' done':'');
+      d.innerHTML='<input type="checkbox"'+(state[i]?' checked':'')+'><span>'+t+'</span>';
+      d.querySelector('input').addEventListener('change',function(e){state[i]=e.target.checked;store.set(key,state);d.classList.toggle('done',e.target.checked);if(key==='tl')updTl()});
+      el.appendChild(d);
+    });
+  }
+  checklist(document.getElementById('attyList'),'atty',[
+    "Can the liaison earn a bonus, and how should it be structured?",
+    "What goes in the MD advisor agreement (rate, duties, records)?",
+    "What are the limits on food and gifts at events?",
+    "What can we say in ads and on social media under dental board rules?"]);
+  checklist(document.getElementById('decList'),'dec',[
+    "Your current numbers: new patients per month, how many come from referrals, how many fly in, and from where",
+    "A budget ceiling for the first 90 days",
+    "Who on your team runs this day to day",
+    "Yes or no on the 60-day liaison test",
+    "Doctors you already know who could be the MD partner",
+    "How many hours a week you can give the book, and whether you want a collaborator",
+    "Your topic limits for podcasts and parent events (what you will and won't say publicly)"]);
+
+  // Timeline
+  var phases=[
+    ["Before your break","About 3 hours total",["Pull current numbers","Start tracking \"who referred you?\"","Book the attorney","Post the liaison role","Start the outcomes-data tracking"]],
+    ["While you're away","Nothing needed from you. Review when you're back",["Liaison candidates narrowed to a shortlist","Target list of 120 practices built","Podcast one-sheet and list of 50 shows drafted","Referral kit drafted"]],
+    ["Weeks 1–2 after you're back","About 2 hours a week",["Hire the liaison","Attorney meeting","Approve the referral kit","Shortlist 5 MD partner candidates","Pitch the first 15 podcasts"]],
+    ["Weeks 3–6","About 3 hours a week",["Liaison starts on the A list","First lunch-and-learns","First local webinar","First podcasts recorded","Book collaborator chosen"]],
+    ["Weeks 7–10","About 3–4 hours a week",["Liaison moves to the B list","MD partner signed","First Airway Rounds dinner","Book interview sessions underway"]],
+    ["Weeks 11–13","About 3 hours a week",["Day-60 decision on the liaison","CME partner booked for a spring course","First quarterly outcomes report","Book proposal draft","Day-90 scoreboard review"]]];
+  var tl=document.getElementById('timeline'),flat=[];
+  phases.forEach(function(p){p[2].forEach(function(t){flat.push(t)})});
+  var tlState=store.get('tl',{}),idx=0;
+  phases.forEach(function(p){
+    var ph=document.createElement('div');ph.className='phase card';ph.style.padding='18px 20px';
+    ph.innerHTML='<div class="when">'+p[0]+'</div><div class="time">'+p[1]+'</div><div class="items" style="margin-top:8px"></div>';
+    var box=ph.querySelector('.items');
+    p[2].forEach(function(t){
+      var i=idx++;var d=document.createElement('label');d.className='task'+(tlState[i]?' done':'');
+      d.innerHTML='<input type="checkbox"'+(tlState[i]?' checked':'')+'><span>'+t+'</span>';
+      d.querySelector('input').addEventListener('change',function(e){tlState[i]=e.target.checked;store.set('tl',tlState);d.classList.toggle('done',e.target.checked);updTl()});
+      box.appendChild(d);
+    });
+    tl.appendChild(ph);
+  });
+  function updTl(){var n=0;for(var k in tlState)if(tlState[k])n++;var pct=Math.round(n/flat.length*100);document.getElementById('tlPct').textContent=pct+'%';document.getElementById('tlBar').style.width=pct+'%'}
+  updTl();
+  document.getElementById('tlReset').onclick=function(){tlState={};store.set('tl',tlState);tl.querySelectorAll('input').forEach(function(x){x.checked=false;x.parentNode.classList.remove('done')});updTl()};
+
+  // Active nav
+  var links=[].slice.call(document.querySelectorAll('nav.tabs a'));
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
+  function onScroll(){
+    var y=window.scrollY+120,cur=0;
+    secs.forEach(function(s,i){if(s&&s.offsetTop<=y)cur=i});
+    links.forEach(function(a,i){a.classList.toggle('active',i===cur&&window.scrollY>200)});
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+})();
+</script>
+</body>
+</html>
